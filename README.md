@@ -24,7 +24,7 @@ Building scalable, high-performance web applications with React, TypeScript, and
 
 ## About Me
 
-Frontend Engineer with 4+ years of experience building scalable web applications with modern technologies.
+Software Engineer with 4+ years of experience building scalable web applications with modern technologies.
 
 Passionate about clean architecture, developer experience, and building products that are fast, reliable, and easy to maintain.
 
@@ -32,7 +32,7 @@ Currently expanding my expertise in backend engineering, distributed systems, so
 
 ## Skills
 
-**Frontend:** React, Next.js, TypeScript, JavaScript, Redux, React Query, Tailwind CSS
+**Software:** React, Next.js, TypeScript, JavaScript, Redux, React Query, Tailwind CSS
 
 **Backend:** Node.js, NestJS, Express, GraphQL, PostgreSQL, Prisma
 
